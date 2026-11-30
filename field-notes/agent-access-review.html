@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The access review nobody runs: AI agents | HIAG Field Notes</title>
+  <meta name="description" content="Agents are non-human identities with unusually broad permissions, and they usually escape access review.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="../index.html">HIAG <span>| Human Intelligence Advocacy Group</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../start-here.html">Start here</a></li>
+          <li><a href="../field-notes.html" aria-current="page">Field notes</a></li>
+          <li><a href="../playbook.html">The Playbook</a></li>
+          <li><a href="../support.html">Support HIAG</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p class="meta"><a href="../field-notes.html">Field notes</a> · HIAG · November 2026</p>
+    <h1>The access review nobody runs: AI agents</h1>
+    <div class="prose">
+      <p class="lede">Human access gets reviewed. Someone certifies each quarter that people still need what they have. Non-human identities usually escape this entirely, and AI agents are non-human identities with unusually broad permissions.</p>
+
+      <h2>Keep an agent register</h2>
+      <p>Before an auditor or an incident asks &ldquo;what can this thing touch?&rdquo;, have the answer written down. For each agent, record at least:</p>
+      <ul>
+        <li>Name, purpose, and the actual identity it runs as</li>
+        <li>Human owner and backup</li>
+        <li>Permission model: delegated (acts as the user) or application (acts as itself)</li>
+        <li>Every tool it can call, marked read or write</li>
+        <li>Systems it can reach and the data classifications it can touch</li>
+        <li>Approval pattern, rate limits, and circuit breaker thresholds</li>
+        <li>Where its logs go and how long they are kept</li>
+        <li>Last access review date and decommission plan</li>
+      </ul>
+
+      <h2>Put agents in the review cycle</h2>
+      <p>Review quarterly for anything with write access and semi-annually otherwise. The reviewer is the human owner. The review must cover the <strong>tool list</strong>, not just the permission grants, because the tool list is where the real capability lives.</p>
+
+      <h2>Watch for drift</h2>
+      <p>An agent approved with three read tools that now has seven, two of which write, has changed materially and should be re-tiered. Compare the register to the running configuration automatically if you can. Manual comparison does not survive a busy quarter.</p>
+
+      <div class="callout"><p><strong>Start here:</strong> list every non-human identity used by an AI system, give each one a named human owner, and add them to the next scheduled access review.</p></div>
+      <hr>
+      <p class="meta">Adapted from <a href="../playbook.html"><em>The AI Governance Playbook</em></a>, chapter &ldquo;Agents, Tool Calling, and Non Human Identity.&rdquo; Free to share under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Practitioner guidance, not legal advice.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>&copy; 2026 HIAG. The AI Governance Playbook is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+      <p>HIAG is not a registered charity or nonprofit. Contributions are not tax-deductible.</p>
+      <p>Contact: <a href="mailto:jocharflet@gmail.com">jocharflet@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>

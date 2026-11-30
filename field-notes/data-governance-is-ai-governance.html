@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data governance is AI governance | HIAG Field Notes</title>
+  <meta name="description" content="Most AI governance controls resolve to five data basics: ownership, classification, quality, lineage, and retention.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="../index.html">HIAG <span>| Human Intelligence Advocacy Group</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../start-here.html">Start here</a></li>
+          <li><a href="../field-notes.html" aria-current="page">Field notes</a></li>
+          <li><a href="../playbook.html">The Playbook</a></li>
+          <li><a href="../support.html">Support HIAG</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p class="meta"><a href="../field-notes.html">Field notes</a> · HIAG · November 2026</p>
+    <h1>Data governance is AI governance</h1>
+    <div class="prose">
+      <p class="lede">Much of what gets called AI governance is data governance in a new suit. The organizations that adopt AI safely and quickly tend to be the ones that did the unglamorous data work first.</p>
+
+      <h2>The dependency chain</h2>
+      <p>You cannot control what an AI system reaches without knowing where the data lives. You cannot judge whether a use is appropriate without knowing how sensitive the data is. You cannot classify sensitivity without an owner with authority to decide. You cannot trust output without knowing whether the input is accurate and current. You cannot honor a deletion request without knowing where a record went. And you cannot prove any of it without lineage.</p>
+      <div class="callout"><p>Ownership, classification, quality, lineage, retention. Almost every AI governance control resolves to one of these five.</p></div>
+      <p>If you are asked to stand up AI governance where there is no data ownership model, say so early and in writing. The honest framing is that the AI program has surfaced a foundational gap, and that gap is now on the critical path.</p>
+
+      <h2>What AI actually changes</h2>
+      <ul>
+        <li><strong>Aggregation becomes easy.</strong> A retrieval system can combine pieces the user is entitled to see into an answer more sensitive than any single source. Classification built around documents and tables does not catch this.</li>
+        <li><strong>Purpose becomes fluid.</strong> A general assistant has whatever purpose the user types. Purpose limits have to be enforced at query time, not only at design time.</li>
+        <li><strong>Persistence becomes ambiguous.</strong> Data in a prompt may persist in provider logs, conversation history, vector indexes, and evaluation sets. Retention schedules must be extended to cover them.</li>
+      </ul>
+
+      <h2>A minimum data foundation, in order</h2>
+      <ol>
+        <li><strong>Name owners for the domains that matter.</strong> Business leaders, not IT managers. This is political work and the hardest step.</li>
+        <li><strong>Use four classification tiers, no more.</strong> Plain definitions and examples for each.</li>
+        <li><strong>Classify the sources AI will touch first.</strong> Follow the AI roadmap. Depth over breadth.</li>
+        <li><strong>Map lineage for those sources only.</strong> A documented whiteboard sketch beats a tooling project that finishes next year.</li>
+        <li><strong>Set a quality baseline</strong> for completeness, currency, and accuracy on the fields that matter. Stale grounding data produces confident wrong answers and erodes trust.</li>
+        <li><strong>Confirm retention is enforced,</strong> not just written. Records that should have aged out become an AI problem the moment an index picks them up.</li>
+      </ol>
+      <p>Run this in parallel with the first AI use cases rather than in front of them. Sequential foundation building kills momentum.</p>
+
+      <h2>Write down what terms mean</h2>
+      <p>The hardest part of data integration is rarely the pipeline. It is agreeing what a term means: who counts as active, whether a contractor is a worker, what a termination date means with a notice period. Those disputes get worse when a model answers in confident prose with no visible assumptions. Treat semantic definitions as a governance artifact, attach them to the data, and include them in retrieval context for systems that answer quantitative questions.</p>
+      <hr>
+      <p class="meta">Adapted from <a href="../playbook.html"><em>The AI Governance Playbook</em></a>, chapter &ldquo;Data Governance Is AI Governance.&rdquo; Free to share under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Practitioner guidance, not legal advice.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>&copy; 2026 HIAG. The AI Governance Playbook is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+      <p>HIAG is not a registered charity or nonprofit. Contributions are not tax-deductible.</p>
+      <p>Contact: <a href="mailto:jocharflet@gmail.com">jocharflet@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>

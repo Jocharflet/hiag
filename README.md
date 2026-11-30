@@ -5,7 +5,7 @@ Static site for the Human Intelligence Advocacy Group, served at https://hiag.on
 ## Pages
 
 - `index.html`: home and mission
-- `regulatory-tracker.html`: dated status of AI laws, frameworks, and standards with primary sources. Re-verify each item on schedule, update its "Last verified" date and labels, the summary tables, and the change log at the bottom of the page.
+- `regulatory-tracker.html`: dated status of AI laws, frameworks, and standards with primary sources. Re-verify each item on schedule, update its "Last verified" date and labels, the summary tables, and add an entry to the "What changed" list near the top. Filters read the data-juris, data-topic and data-status attributes on each section.item; set them for any new item.
 - `playbook.html`: The AI Governance Playbook download and license terms (CC BY-NC 4.0)
 - `support.html`: voluntary contributions through Ko-fi (https://ko-fi.com/hiagonline) (not tax-deductible)
 

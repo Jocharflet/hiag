@@ -52,9 +52,11 @@
     <nav class="toc" aria-label="On this page">
       <strong>On this page</strong>
       <ol>
+        <li><a href="#changes">What changed</a></li>
         <li><a href="#glance">At a glance</a></li>
         <li><a href="#dates">Upcoming dates</a></li>
         <li><a href="#eu">EU AI Act</a></li>
+        <li><a href="#gdpr">GDPR</a></li>
         <li><a href="#nist">NIST AI RMF and the Generative AI Profile</a></li>
         <li><a href="#iso">ISO/IEC 42001, 42005, 42006</a></li>
         <li><a href="#federal">US federal executive actions</a></li>
@@ -69,7 +71,46 @@
 
     <p class="meta">Labels: <span class="st st-ok">Verified</span> confirmed from the primary source text. <span class="st st-part">Partly verified</span> the main facts are confirmed, but a detail rests on recitals, arithmetic, or a secondary source, as noted. <span class="st st-unconf">Unconfirmed</span> not confirmed from a primary source.</p>
 
+    <h2 id="changes">What changed</h2>
+    <p class="meta">Newest first. Each scheduled re-check adds an entry, even when nothing changed.</p>
+    <ul class="changes">
+      <li><strong>30 Nov 2026:</strong> Added GDPR, including the status of the proposed EU digital omnibus changes. Added filters by jurisdiction, topic, and status.</li>
+      <li><strong>30 Nov 2026:</strong> Tracker published. All items checked against primary sources.</li>
+    </ul>
+
     <h2 id="glance">At a glance</h2>
+    <form class="filters no-print" id="filters" aria-label="Filter the tracker" hidden>
+      <label>Jurisdiction
+        <select id="f-juris">
+          <option value="">All</option>
+          <option>EU</option>
+          <option>International</option>
+          <option>US federal</option>
+          <option>US state</option>
+          <option>US city</option>
+        </select>
+      </label>
+      <label>Topic
+        <select id="f-topic">
+          <option value="">All</option>
+          <option value="ai-law">AI-specific law</option>
+          <option value="privacy">Data privacy</option>
+          <option value="employment">Employment</option>
+          <option value="gpai">General-purpose AI</option>
+          <option value="standards">Standards and frameworks</option>
+        </select>
+      </label>
+      <label>Status
+        <select id="f-status">
+          <option value="">All</option>
+          <option value="verified">Verified</option>
+          <option value="partly">Partly verified</option>
+          <option value="unconfirmed">Has unconfirmed facts</option>
+        </select>
+      </label>
+      <button type="button" id="f-reset">Clear</button>
+      <p class="meta" id="f-count" aria-live="polite"></p>
+    </form>
     <div class="table-wrap">
       <table>
         <caption>Status summary, 30 November 2026</caption>
@@ -77,15 +118,16 @@
           <tr><th scope="col">Item</th><th scope="col">Type</th><th scope="col">Status</th><th scope="col">Next key date</th><th scope="col">Checked</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row"><a href="#eu">EU AI Act</a> (as amended by Reg. 2026/1744)</th><td>Binding law (EU)</td><td>In force; phased application</td><td>2 Dec 2027: Annex III high-risk rules apply</td><td><span class="st st-part">Partly verified</span> 30 Nov 2026</td></tr>
-          <tr><th scope="row"><a href="#nist">NIST AI RMF 1.0</a> and AI 600-1</th><td>Voluntary framework (US)</td><td>1.0 current; revision announced</td><td>None announced</td><td><span class="st st-ok">Verified</span> 30 Nov 2026</td></tr>
-          <tr><th scope="row"><a href="#iso">ISO/IEC 42001 family</a></th><td>Voluntary, certifiable standard</td><td>Published</td><td>None</td><td><span class="st st-part">Partly verified</span> 30 Nov 2026</td></tr>
-          <tr><th scope="row"><a href="#federal">US executive order on state AI laws</a></th><td>Executive policy (US)</td><td>In effect; does not itself preempt state law</td><td>Depends on Congress and courts</td><td><span class="st st-part">Partly verified</span> 30 Nov 2026</td></tr>
-          <tr><th scope="row"><a href="#colorado">Colorado SB 26-189</a></th><td>State law</td><td>Enacted; AG rules adopted, not yet final</td><td>1 Jan 2027: duties begin</td><td><span class="st st-ok">Verified</span> 30 Nov 2026</td></tr>
-          <tr><th scope="row"><a href="#california">California CCPA regulations (ADMT, risk assessments, audits)</a></th><td>State regulation</td><td>Effective 1 Jan 2026; phased</td><td>1 Jan 2027: ADMT requirements</td><td><span class="st st-ok">Verified</span> 30 Nov 2026</td></tr>
-          <tr><th scope="row"><a href="#illinois">Illinois HB 3773</a></th><td>State law (employment)</td><td>In effect since 1 Jan 2026; notice rules on hold</td><td>Notice rules: no date</td><td><span class="st st-part">Partly verified</span> 30 Nov 2026</td></tr>
-          <tr><th scope="row"><a href="#texas">Texas HB 149 (TRAIGA)</a></th><td>State law</td><td>In effect since 1 Jan 2026</td><td>None</td><td><span class="st st-ok">Verified</span> 30 Nov 2026</td></tr>
-          <tr><th scope="row"><a href="#nyc">NYC Local Law 144</a></th><td>City law (employment)</td><td>Enforced since 5 Jul 2023</td><td>None</td><td><span class="st st-ok">Verified</span> 30 Nov 2026</td></tr>
+          <tr data-juris="EU" data-topic="ai-law gpai employment" data-status="partly"><th scope="row"><a href="#eu">EU AI Act</a> (as amended by Reg. 2026/1744)</th><td>Binding law (EU)</td><td>In force; phased application</td><td>2 Dec 2027: Annex III high-risk rules apply</td><td><span class="st st-part">Partly verified</span> 30 Nov 2026</td></tr>
+          <tr data-juris="EU" data-topic="privacy" data-status="partly"><th scope="row"><a href="#gdpr">GDPR</a></th><td>Binding law (EU)</td><td>In force; amendments proposed, not adopted</td><td>None set; Parliament position pending</td><td><span class="st st-part">Partly verified</span> 30 Nov 2026</td></tr>
+          <tr data-juris="International" data-topic="standards" data-status="verified"><th scope="row"><a href="#nist">NIST AI RMF 1.0</a> and AI 600-1</th><td>Voluntary framework (US)</td><td>1.0 current; revision announced</td><td>None announced</td><td><span class="st st-ok">Verified</span> 30 Nov 2026</td></tr>
+          <tr data-juris="International" data-topic="standards" data-status="partly"><th scope="row"><a href="#iso">ISO/IEC 42001 family</a></th><td>Voluntary, certifiable standard</td><td>Published</td><td>None</td><td><span class="st st-part">Partly verified</span> 30 Nov 2026</td></tr>
+          <tr data-juris="US federal" data-topic="ai-law" data-status="partly"><th scope="row"><a href="#federal">US executive order on state AI laws</a></th><td>Executive policy (US)</td><td>In effect; does not itself preempt state law</td><td>Depends on Congress and courts</td><td><span class="st st-part">Partly verified</span> 30 Nov 2026</td></tr>
+          <tr data-juris="US state" data-topic="ai-law employment" data-status="verified"><th scope="row"><a href="#colorado">Colorado SB 26-189</a></th><td>State law</td><td>Enacted; AG rules adopted, not yet final</td><td>1 Jan 2027: duties begin</td><td><span class="st st-ok">Verified</span> 30 Nov 2026</td></tr>
+          <tr data-juris="US state" data-topic="privacy employment ai-law" data-status="verified"><th scope="row"><a href="#california">California CCPA regulations (ADMT, risk assessments, audits)</a></th><td>State regulation</td><td>Effective 1 Jan 2026; phased</td><td>1 Jan 2027: ADMT requirements</td><td><span class="st st-ok">Verified</span> 30 Nov 2026</td></tr>
+          <tr data-juris="US state" data-topic="employment" data-status="partly"><th scope="row"><a href="#illinois">Illinois HB 3773</a></th><td>State law (employment)</td><td>In effect since 1 Jan 2026; notice rules on hold</td><td>Notice rules: no date</td><td><span class="st st-part">Partly verified</span> 30 Nov 2026</td></tr>
+          <tr data-juris="US state" data-topic="ai-law" data-status="verified"><th scope="row"><a href="#texas">Texas HB 149 (TRAIGA)</a></th><td>State law</td><td>In effect since 1 Jan 2026</td><td>None</td><td><span class="st st-ok">Verified</span> 30 Nov 2026</td></tr>
+          <tr data-juris="US city" data-topic="employment" data-status="verified"><th scope="row"><a href="#nyc">NYC Local Law 144</a></th><td>City law (employment)</td><td>Enforced since 5 Jul 2023</td><td>None</td><td><span class="st st-ok">Verified</span> 30 Nov 2026</td></tr>
         </tbody>
       </table>
     </div>
@@ -109,6 +151,7 @@
     </div>
 
     <!-- ============ EU ============ -->
+    <section class="item" data-juris="EU" data-topic="ai-law gpai employment" data-status="partly">
     <h2 id="eu">EU AI Act</h2>
     <p class="meta">Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744 (&ldquo;Digital Omnibus on AI&rdquo;). Last verified 30 November 2026. <span class="st st-part">Partly verified</span></p>
     <div class="prose">
@@ -143,7 +186,36 @@
       <p class="meta">Not confirmed on this check: the operative text of amended Art. 113, and whether Art. 50(2) itself was amended.</p>
     </div>
 
+    </section>
+
+    <!-- ============ GDPR ============ -->
+    <section class="item" data-juris="EU" data-topic="privacy" data-status="partly">
+    <h2 id="gdpr">GDPR (EU General Data Protection Regulation)</h2>
+    <p class="meta">Regulation (EU) 2016/679. Last verified 30 November 2026. <span class="st st-part">Partly verified</span></p>
+    <div class="prose">
+      <h3>Status</h3>
+      <p>In force. Adopted 27 April 2016 and entered into force 24 May 2016 (confirmed from EUR-Lex). It has applied since 25 May 2018 under Article 99; that article was not re-read on this check.</p>
+      <p><strong>Proposed changes.</strong> The EU&rsquo;s &ldquo;digital omnibus&rdquo; proposal would amend the GDPR. The Council of the EU agreed its negotiating position on 21 October 2026 (date from the Council&rsquo;s press release address; the page text could not be read on this check). A secondary source dated 23 November 2026 reports that the European Parliament has not yet adopted its position, that negotiations between the institutions are not expected before 2027, and that nothing is law yet. Details of the proposed GDPR changes are <span class="st st-unconf">Unconfirmed</span> from primary sources, so they are not summarized here.</p>
+      <h3>What it means in practice for AI</h3>
+      <ul>
+        <li>Every use of personal data in an AI system, including training, fine-tuning, and retrieval, needs a lawful basis. Reusing data collected for another purpose needs its own analysis.</li>
+        <li>Decisions based solely on automated processing that have legal or similarly significant effects carry extra rights (Article 22). A rubber-stamp reviewer does not make a decision &ldquo;not solely automated&rdquo;.</li>
+        <li>Most substantive AI uses of personal data will need a data protection impact assessment (Article 35). Under the amended EU AI Act, a fundamental rights impact assessment can cross-reference it.</li>
+        <li>Plan for access and erasure requests against AI systems. Retrieval designs, where deleting the source removes the data from reach, are easier to defend than training personal data into a model.</li>
+        <li>Until any omnibus changes are adopted and in force, comply with the GDPR as it stands.</li>
+      </ul>
+      <h3>Sources</h3>
+      <ul>
+        <li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">Regulation (EU) 2016/679, EUR-Lex</a> (primary)</li>
+        <li><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/10/21/digital-rulebook-council-agrees-position-to-simplify-data-protection-privacy-and-cyber-reporting-rules/">Council of the EU press release, 21 October 2026</a> (primary; could not be read on this check)</li>
+        <li><a href="https://obligara.com/news/2026-11-23-digital-omnibus-gdpr-one-year">Obligara: The Digital Omnibus turns one</a> (secondary, 23 November 2026)</li>
+      </ul>
+    </div>
+
+    </section>
+
     <!-- ============ NIST ============ -->
+    <section class="item" data-juris="International" data-topic="standards" data-status="verified">
     <h2 id="nist">NIST AI RMF and the Generative AI Profile</h2>
     <p class="meta">United States, voluntary. Last verified 30 November 2026. <span class="st st-ok">Verified</span></p>
     <div class="prose">
@@ -163,7 +235,10 @@
       <p class="meta">Not checked on this pass: the status of NIST&rsquo;s Cyber AI Profile draft.</p>
     </div>
 
+    </section>
+
     <!-- ============ ISO ============ -->
+    <section class="item" data-juris="International" data-topic="standards" data-status="partly">
     <h2 id="iso">ISO/IEC 42001, 42005, 42006</h2>
     <p class="meta">International standards, voluntary. Last verified 30 November 2026. <span class="st st-part">Partly verified</span></p>
     <div class="prose">
@@ -187,7 +262,10 @@
       </ul>
     </div>
 
+    </section>
+
     <!-- ============ Federal ============ -->
+    <section class="item" data-juris="US federal" data-topic="ai-law" data-status="partly">
     <h2 id="federal">US federal executive actions</h2>
     <p class="meta">Executive order &ldquo;Ensuring a National Policy Framework for Artificial Intelligence&rdquo;, 90 FR 58499, published 16 December 2025. Last verified 30 November 2026. <span class="st st-part">Partly verified</span></p>
     <div class="prose">
@@ -207,7 +285,10 @@
       <p class="meta">The executive order number (14365) and signing date (11 December 2025) come from the secondary source and are not confirmed from the Federal Register page.</p>
     </div>
 
+    </section>
+
     <!-- ============ Colorado ============ -->
+    <section class="item" data-juris="US state" data-topic="ai-law employment" data-status="verified">
     <h2 id="colorado">Colorado</h2>
     <p class="meta">SB 26-189, Automated Decision-Making Technology. Last verified 30 November 2026. <span class="st st-ok">Verified</span></p>
     <div class="prose">
@@ -232,7 +313,10 @@
       </ul>
     </div>
 
+    </section>
+
     <!-- ============ California ============ -->
+    <section class="item" data-juris="US state" data-topic="privacy employment ai-law" data-status="verified">
     <h2 id="california">California (CCPA ADMT regulations)</h2>
     <p class="meta">California Privacy Protection Agency regulations on ADMT, risk assessments, and cybersecurity audits. Last verified 30 November 2026. <span class="st st-ok">Verified</span></p>
     <div class="prose">
@@ -258,7 +342,10 @@
       <p class="meta">Compliance dates are from the CPPA announcement; the regulation text itself was not re-read on this check. The employee and applicant point reflects the CCPA&rsquo;s definition of consumer and was not re-checked today.</p>
     </div>
 
+    </section>
+
     <!-- ============ Illinois ============ -->
+    <section class="item" data-juris="US state" data-topic="employment" data-status="partly">
     <h2 id="illinois">Illinois (HB 3773)</h2>
     <p class="meta">Amendments to the Illinois Human Rights Act on AI in employment (Public Act 103-0804). Last verified 30 November 2026. <span class="st st-part">Partly verified</span></p>
     <div class="prose">
@@ -278,7 +365,10 @@
       <p class="meta">The statute text on the Illinois General Assembly site could not be read on this check. The zip code proxy and notice duty are from the state-hosted training materials and the playbook&rsquo;s earlier research, not re-read from the statute.</p>
     </div>
 
+    </section>
+
     <!-- ============ Texas ============ -->
+    <section class="item" data-juris="US state" data-topic="ai-law" data-status="verified">
     <h2 id="texas">Texas (TRAIGA)</h2>
     <p class="meta">HB 149, Texas Responsible Artificial Intelligence Governance Act. Last verified 30 November 2026. <span class="st st-ok">Verified</span></p>
     <div class="prose">
@@ -304,7 +394,10 @@
       </ul>
     </div>
 
+    </section>
+
     <!-- ============ NYC ============ -->
+    <section class="item" data-juris="US city" data-topic="employment" data-status="verified">
     <h2 id="nyc">New York City Local Law 144</h2>
     <p class="meta">Automated employment decision tools (AEDT). Last verified 30 November 2026. <span class="st st-ok">Verified</span></p>
     <div class="prose">
@@ -322,6 +415,8 @@
       </ul>
     </div>
 
+    </section>
+
     <!-- ============ Method ============ -->
     <h2 id="method">How this page is maintained</h2>
     <div class="prose">
@@ -334,15 +429,6 @@
       <p>For how these rules translate into a working program, see <a href="playbook.html">The AI Governance Playbook</a>, Chapter 4.</p>
     </div>
 
-    <h3>Change log</h3>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th scope="col">Date</th><th scope="col">Change</th></tr></thead>
-        <tbody>
-          <tr><td>30 Nov 2026</td><td>Tracker published. All items checked against primary sources.</td></tr>
-        </tbody>
-      </table>
-    </div>
   </main>
 
   <footer class="site-footer">
@@ -352,5 +438,38 @@
       <p>Contact: <a href="mailto:jocharflet@gmail.com">jocharflet@gmail.com</a></p>
     </div>
   </footer>
+
+  <script>
+  (function () {
+    var form = document.getElementById('filters');
+    if (!form) return;
+    form.hidden = false;
+    var j = document.getElementById('f-juris'), t = document.getElementById('f-topic'), st = document.getElementById('f-status');
+    var items = document.querySelectorAll('[data-juris]');
+    var sections = document.querySelectorAll('section.item');
+    var count = document.getElementById('f-count');
+    function match(el) {
+      if (j.value && el.dataset.juris !== j.value) return false;
+      if (t.value && el.dataset.topic.split(' ').indexOf(t.value) === -1) return false;
+      if (st.value === 'unconfirmed') return el.querySelector('.st-unconf') !== null;
+      if (st.value && el.dataset.status !== st.value) return false;
+      return true;
+    }
+    function apply() {
+      var shown = 0;
+      items.forEach(function (el) {
+        var target = el;
+        if (el.tagName === 'TR') target = document.getElementById(el.querySelector('a').getAttribute('href').slice(1)).parentNode;
+        var ok = match(target);
+        el.hidden = !ok;
+        if (ok && el.tagName === 'SECTION') shown++;
+      });
+      var filtered = j.value || t.value || st.value;
+      count.textContent = filtered ? 'Showing ' + shown + ' of ' + sections.length + ' items.' : '';
+    }
+    [j, t, st].forEach(function (el) { el.addEventListener('change', apply); });
+    document.getElementById('f-reset').addEventListener('click', function () { j.value = t.value = st.value = ''; apply(); });
+  })();
+  </script>
 </body>
 </html>

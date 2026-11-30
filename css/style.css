@@ -286,3 +286,13 @@ blockquote.excerpt p { margin: 0.75rem 0; }
 .st-unconf { color: var(--sev-high); background: var(--sev-high-bg); }
 
 .card h2 { margin: 0 0 0.5rem; padding: 0; border: 0; font-size: 1.05rem; }
+
+/* ---------- Tracker filters and change list ---------- */
+.filters { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: flex-end; background: var(--surface); border-radius: var(--radius); padding: 0.75rem 1rem; margin: 0 0 1rem; }
+.filters label { display: flex; flex-direction: column; font-size: 0.85rem; font-weight: 600; gap: 0.2rem; }
+.filters select, .filters button { font: inherit; font-weight: 400; font-size: 0.95rem; padding: 0.35rem 0.5rem; border: 1px solid var(--border); border-radius: 4px; background: var(--bg); color: var(--text); }
+.filters button { cursor: pointer; color: var(--accent); }
+.filters p { margin: 0; width: 100%; }
+.filters p:empty { display: none; }
+[hidden] { display: none !important; }
+ul.changes { max-width: var(--measure); }

@@ -284,3 +284,5 @@ blockquote.excerpt p { margin: 0.75rem 0; }
 .st-ok     { color: var(--sev-low);  background: var(--sev-low-bg); }
 .st-part   { color: var(--sev-med);  background: var(--sev-med-bg); }
 .st-unconf { color: var(--sev-high); background: var(--sev-high-bg); }
+
+.card h2 { margin: 0 0 0.5rem; padding: 0; border: 0; font-size: 1.05rem; }

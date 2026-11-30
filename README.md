@@ -25,4 +25,4 @@ After DNS resolves, turn on **Enforce HTTPS** in Settings > Pages.
 
 ## Open items
 
-- Add the final playbook PDF to `downloads/` and update the link in `playbook.html`.
+- None.

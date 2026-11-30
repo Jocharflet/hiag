@@ -6,7 +6,7 @@ Static site for the Human Intelligence Advocacy Group, served at https://hiag.on
 
 - `index.html`: home and mission
 - `playbook.html`: The AI Governance Playbook download and license terms (CC BY-NC 4.0)
-- `support.html`: voluntary contributions through Ko-fi (not tax-deductible)
+- `support.html`: voluntary contributions through Ko-fi (https://ko-fi.com/hiagonline) (not tax-deductible)
 
 Shared styles are in `css/style.css`. There is no build step.
 
@@ -25,5 +25,4 @@ After DNS resolves, turn on **Enforce HTTPS** in Settings > Pages.
 
 ## Open items
 
-- Replace the Ko-fi placeholder link in `support.html`.
 - Add the final playbook PDF to `downloads/` and update the link in `playbook.html`.

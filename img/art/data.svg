@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Data stores with classification labels">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf4f1"/><stop offset="1" stop-color="#c7e1d8"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<circle cx="70" cy="330" r="100" fill="#ffffff" opacity="0.35"/>
+<g fill="#ffffff" stroke="#2f6b5a" stroke-width="4">
+<path d="M110 120 v150 c0 17 40 30 90 30 s90 -13 90 -30 v-150"/>
+<ellipse cx="200" cy="120" rx="90" ry="30"/>
+<path d="M110 170 c0 17 40 30 90 30 s90 -13 90 -30" fill="none"/>
+<path d="M110 220 c0 17 40 30 90 30 s90 -13 90 -30" fill="none"/>
+</g>
+<g><rect x="250" y="150" width="96" height="34" rx="17" fill="#2f6b5a"/><text x="298" y="173" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">PUBLIC</text></g>
+<g><rect x="232" y="235" width="128" height="34" rx="17" fill="#1f4e79"/><text x="296" y="258" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">RESTRICTED</text></g>
+</svg>

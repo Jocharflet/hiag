@@ -1,6 +1,4 @@
 /* HIAG home page: light, calm layout. Loaded only by index.html. */
-.brand-logo { display: inline-flex; align-items: center; }
-.brand-logo img { height: 48px; width: auto; display: block; }
 
 .home-intro { max-width: 46rem; margin: 1.5rem auto 2.5rem; text-align: center; }
 .home-intro h1 { font-size: 2.3rem; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 1rem; }

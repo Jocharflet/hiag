@@ -22,11 +22,12 @@
   <meta name="twitter:description" content="HIAG: AI governance that keeps people in charge of the decisions that matter most. Home of the free AI Governance Playbook.">
   <meta name="twitter:image" content="https://hiag.online/img/og-card.png">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
+<body class="home">
   <header class="site-header">
     <div class="inner">
-      <a class="brand" href="index.html">HIAG <span>| Human Intelligence Advocacy Group</span></a>
+      <a class="brand-logo" href="index.html"><img src="img/art/logo.svg" alt="HIAG, Human Intelligence Advocacy Group" width="262" height="48"></a>
       <nav class="site-nav" aria-label="Main">
         <ul>
           <li><a href="index.html" aria-current="page">Home</a></li>
@@ -41,33 +42,55 @@
   </header>
 
   <main>
-    <h1>Human Intelligence Advocacy Group</h1>
-    <p class="mission">Good AI governance keeps people in charge of the decisions that matter most, and lets routine, low-risk work move without unnecessary review, so human attention goes where it counts.</p>
+    <section class="home-intro">
+      <h1>Human Intelligence Advocacy Group</h1>
+      <p class="tagline">Good AI governance keeps people in charge of the decisions that matter most, and lets routine, low-risk work move without unnecessary review, so human attention goes where it counts.</p>
+      <p><a class="button" href="playbook.html">Get the free playbook</a><a class="button secondary" href="start-here.html">Start here</a></p>
+    </section>
 
-    <div class="prose">
-      <p>HIAG is built around that idea. It was founded by a data and AI governance practitioner and starts with one free resource: <em>The AI Governance Playbook</em>.</p>
+    <div class="art-row" aria-hidden="true">
+      <img src="img/art/governance.svg" alt="">
+      <img src="img/art/data.svg" alt="">
+      <img src="img/art/people.svg" alt="">
+      <img src="img/art/oversight.svg" alt="">
     </div>
 
-    <h2>The AI Governance Playbook</h2>
-    <div class="prose">
-      <p><em>A Practitioner&rsquo;s Guide to Responsible AI, Data, and Delivery.</em> Written for developers, managers, directors, VPs, and executive stakeholders. It covers what sits between AI policy and configuration: who owns a system, what data it can see, what identity it uses, how it is evaluated, and how you prove any of it to an auditor later.</p>
-      <p>The playbook is free to read, share, and adapt with credit.</p>
-      <p><a class="button" href="playbook.html">Get the playbook</a><a class="button secondary" href="support.html">Support HIAG</a></p>
-    </div>
+    <section class="home-section" aria-labelledby="what-h">
+      <h2 id="what-h">What we do</h2>
+      <p class="center-intro">HIAG was founded by a data and AI governance practitioner. It publishes free, practical resources for governing AI and the data behind it.</p>
+      <div class="three-col">
+        <div>
+          <h3>The AI Governance Playbook</h3>
+          <p>A free practitioner&rsquo;s guide to what sits between AI policy and configuration: ownership, data, identity, evaluation, and evidence. Templates are in the appendices.</p>
+          <a class="more" href="playbook.html">Get the playbook &rarr;</a>
+        </div>
+        <div>
+          <h3>Field notes</h3>
+          <p>Short, practical notes adapted from the playbook on human oversight, AI agent access, data foundations, and making the case for governance.</p>
+          <a class="more" href="field-notes.html">Read the field notes &rarr;</a>
+        </div>
+        <div>
+          <h3>AI rules tracker</h3>
+          <p>A dated summary of where the main AI laws, frameworks, and standards stand, with plain-language notes and a primary source for each.</p>
+          <a class="more" href="regulatory-tracker.html">Check the tracker &rarr;</a>
+        </div>
+      </div>
+    </section>
 
-    <h2>Where to begin</h2>
-    <div class="cards">
-      <article class="card">
-        <div class="tag">Guide</div>
-        <h3><a href="start-here.html">Start here: five steps in 30 days</a></h3>
-        <p>A one-page plan for small organizations using AI tools with no governance yet.</p>
-      </article>
-      <article class="card">
-        <div class="tag">Field notes</div>
-        <h3><a href="field-notes.html">Short, practical notes</a></h3>
-        <p>Human oversight, agent access reviews, data foundations, and how to fund governance.</p>
-      </article>
-    </div>
+    <section class="home-band" aria-labelledby="start-h">
+      <div class="inner">
+        <h2 id="start-h">Getting started</h2>
+        <p class="center-intro">New to AI governance, or looking for something specific?</p>
+        <div class="tiles">
+          <a class="tile" href="start-here.html"><span class="tile-label">Guide</span><span class="tile-title">Five steps in 30 days for small organizations</span></a>
+          <a class="tile" href="field-notes/human-oversight.html"><span class="tile-label">Field note</span><span class="tile-title">Human oversight that is real, not decorative</span></a>
+          <a class="tile" href="field-notes/agent-access-review.html"><span class="tile-label">Field note</span><span class="tile-title">The access review nobody runs: AI agents</span></a>
+          <a class="tile" href="field-notes/data-governance-is-ai-governance.html"><span class="tile-label">Field note</span><span class="tile-title">Data governance is AI governance</span></a>
+          <a class="tile" href="field-notes/fear-argument.html"><span class="tile-label">Field note</span><span class="tile-title">Why the fear argument underperforms</span></a>
+          <a class="tile" href="support.html"><span class="tile-label">Support</span><span class="tile-title">Help keep these resources free</span></a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
